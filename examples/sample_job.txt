@@ -1,0 +1,24 @@
+AI Automation Engineer (Remote, LATAM)
+Company: Acme Workflows
+
+We help mid-size companies automate their back office with LLMs.
+
+What you'll do
+- Design and ship automations that combine LLMs with internal APIs.
+- Build data pipelines and integrations with REST APIs.
+- Own prompts, evaluation and monitoring of LLM features.
+
+Requirements
+- 3+ years of experience in automation or software engineering.
+- Strong Python and SQL.
+- Experience with LLM APIs and prompt engineering.
+- Experience with REST APIs and Git.
+- Docker.
+- Fluent English.
+
+Nice to have
+- n8n, Zapier or Make.
+- Supabase or PostgreSQL.
+- RAG and vector databases.
+
+Salary: USD 3,500 - 5,000 / month
